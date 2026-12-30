@@ -2,7 +2,7 @@
 const WHATSAPP = "256781631700";
 const M = (title,type,genre,vj,rating,views,extra={}) => ({title,type,genre,vj,rating,views,year:2026,about:"Write your description here.",img:"",video:"",...extra});
 const TITLES = [
-  M("Spiderman brand new day","movie","Sci-Fi","VJ Junior",7.0,100,{img:"img/spiderman brand newday.jpg"}),
+ M("Spiderman brand new day","movie","Sci-Fi","VJ Junior",7.0,100,{img:"https://rojazgraphix001.github.io/roja/spiderman.jpg"}),
  M("Night Convoy","movie","Action","VJ Kato",7.7,950),
  M("River of Kings","movie","Drama","VJ Amani",8.1,720),
  M("Laugh Tax","movie","Comedy","VJ Kato",6.9,640),
