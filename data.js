@@ -1,5 +1,5 @@
 // EDIT THIS FILE. img: "img/name.jpg" for a poster, video: "video/name.mp4" or a link to play.
-const WHATSAPP = "256700000000";
+const WHATSAPP = "256781631700";
 const M = (title,type,genre,vj,rating,views,extra={}) => ({title,type,genre,vj,rating,views,year:2026,about:"Write your description here.",img:"",video:"",...extra});
 const TITLES = [
   M("Spiderman brand new day","movie","Sci-Fi","VJ Junior",7.0,100,{img:"img/spiderman brand newday.jpg"}),
